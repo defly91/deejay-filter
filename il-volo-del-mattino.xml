@@ -5,7 +5,7 @@
     <link>https://www.deejay.it/programmi/il-volo-del-mattino/</link>
     <description><![CDATA[Fabio Volo ti aspetta in diretta da lunedì a venerdì alle 9. Solo su Radio Deejay.]]></description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:31:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:57:36 +0000</lastBuildDate>
     <itunes:author><![CDATA[Radio Deejay]]></itunes:author>
     <itunes:owner>
       <itunes:name><![CDATA[Radio Deejay]]></itunes:name>
@@ -15,6 +15,38 @@
     <itunes:category text="News" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title><![CDATA[Puntata del 03/12/2026]]></title>
+      <description><![CDATA[Ascolta la lettura di Fabio sul "prendersi cura"<p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>]]></description>
+      <content:encoded><![CDATA[Ascolta la lettura di Fabio sul "prendersi cura"<p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>]]></content:encoded>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.omny.fm/d/clips/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/183391ff-2026-45bb-987e-b51500abe67b/audio.mp3?utm_source=Podcast&amp;in_playlist=5e153015-3c8c-423b-8593-ae3d00a7c474" length="43202019" type="audio/mpeg" />
+      <guid isPermaLink="false"><![CDATA[https://www.deejay.it/programmi/il-volo-del-mattino/puntate/il-volo-del-mattino-del-03-12-2026/]]></guid>
+      <itunes:duration>2698</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>Radio Deejay</itunes:author>
+      <itunes:image href="https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/5e153015-3c8c-423b-8593-ae3d00a7c474/image.jpg?t=1796143021&amp;size=Large" />
+      <media:content url="https://traffic.omny.fm/d/clips/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/183391ff-2026-45bb-987e-b51500abe67b/audio.mp3?utm_source=Podcast&amp;in_playlist=5e153015-3c8c-423b-8593-ae3d00a7c474" type="audio/mpeg">
+        <media:player url="https://omny.fm/shows/il-volo-del-mattino/puntata-del-03-12-2026/embed?media=Audio" />
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Puntata del 02/12/2026]]></title>
+      <description><![CDATA["La differenza": ascolta le parole di Fabio. Telefonica con Arianna di SSCH (un aiuto per i bambini di Gaza).<p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>]]></description>
+      <content:encoded><![CDATA["La differenza": ascolta le parole di Fabio. Telefonica con Arianna di SSCH (un aiuto per i bambini di Gaza).<p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>]]></content:encoded>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.omny.fm/d/clips/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/8e34b77c-3620-4a9c-85ce-b51400a456bf/audio.mp3?utm_source=Podcast&amp;in_playlist=5e153015-3c8c-423b-8593-ae3d00a7c474" length="43252592" type="audio/mpeg" />
+      <guid isPermaLink="false"><![CDATA[https://www.deejay.it/programmi/il-volo-del-mattino/puntate/il-volo-del-mattino-del-02-12-2026/]]></guid>
+      <itunes:duration>2701</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>Radio Deejay</itunes:author>
+      <itunes:image href="https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/5e153015-3c8c-423b-8593-ae3d00a7c474/image.jpg?t=1796143021&amp;size=Large" />
+      <media:content url="https://traffic.omny.fm/d/clips/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/8e34b77c-3620-4a9c-85ce-b51400a456bf/audio.mp3?utm_source=Podcast&amp;in_playlist=5e153015-3c8c-423b-8593-ae3d00a7c474" type="audio/mpeg">
+        <media:player url="https://omny.fm/shows/il-volo-del-mattino/puntata-del-02-12-2026/embed?media=Audio" />
+      </media:content>
+    </item>
     <item>
       <title><![CDATA[Puntata del 01/12/2026]]></title>
       <description><![CDATA[Le persone felici ed infelici: la lettura di Fabio<p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>]]></description>
