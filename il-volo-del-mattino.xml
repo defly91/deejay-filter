@@ -5,7 +5,7 @@
     <link>https://www.deejay.it/programmi/il-volo-del-mattino/</link>
     <description><![CDATA[Fabio Volo ti aspetta in diretta da lunedì a venerdì alle 9. Solo su Radio Deejay.]]></description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:18:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:07:56 +0000</lastBuildDate>
     <itunes:author><![CDATA[Radio Deejay]]></itunes:author>
     <itunes:owner>
       <itunes:name><![CDATA[Radio Deejay]]></itunes:name>
@@ -15,6 +15,22 @@
     <itunes:category text="News" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title><![CDATA[Puntata del 11/12/2026]]></title>
+      <description><![CDATA[E' venerdì e si balla con il momento elettronico.<p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>]]></description>
+      <content:encoded><![CDATA[E' venerdì e si balla con il momento elettronico.<p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>]]></content:encoded>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.omny.fm/d/clips/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/8630a8e2-ccb8-49db-8a5c-b51d009e0065/audio.mp3?utm_source=Podcast&amp;in_playlist=5e153015-3c8c-423b-8593-ae3d00a7c474" length="42135805" type="audio/mpeg" />
+      <guid isPermaLink="false"><![CDATA[https://www.deejay.it/programmi/il-volo-del-mattino/puntate/il-volo-del-mattino-del-11-12-2026/]]></guid>
+      <itunes:duration>2631</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:author>Radio Deejay</itunes:author>
+      <itunes:image href="https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/5e153015-3c8c-423b-8593-ae3d00a7c474/image.jpg?t=1796143021&amp;size=Large" />
+      <media:content url="https://traffic.omny.fm/d/clips/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/8630a8e2-ccb8-49db-8a5c-b51d009e0065/audio.mp3?utm_source=Podcast&amp;in_playlist=5e153015-3c8c-423b-8593-ae3d00a7c474" type="audio/mpeg">
+        <media:player url="https://omny.fm/shows/il-volo-del-mattino/puntata-del-11-12-2026/embed?media=Audio" />
+      </media:content>
+    </item>
     <item>
       <title><![CDATA[Puntata del 10/12/2026]]></title>
       <description><![CDATA[Oggi puntata con diversi contributi per far riflettere.<p>See <a href="https://omnystudio.com/listener">omnystudio.com/listener</a> for privacy information.</p>]]></description>
